@@ -13,16 +13,31 @@
         <button id="submit">Convert</button>
     </div>
     <div class="to">
-        <input type="radio" id="fromfahrenheit">
-        <input type="radio" id="fromcelcius">
-        <input type="radio" id="fromreamur">
-        <input type="radio" id="fromkelvin">
+        <input type="checkbox" id="fromfahrenheit">
+        <label>Fahrenheit</label>
+
+        <input type="checkbox" id="fromcelcius">
+        <label>Celcius</label>
+    
+        <input type="checkbox" id="fromreamur">
+        <label>Reamur</label>
+    
+        <input type="checkbox" id="fromkelvin">
+        <label>Kelvin</label>
     </div>
     <div class="result-container">
-        <div class="fahrenheit" id="fh"></div>
-        <div class="celcius" id="ch"></div>
-        <div class="reamur" id="reamur"></div>
-        <div class="kelvin" id="kv"></div>
+        <div class="fahrenheit">
+            Fahrenheit: <span id="fh"></span>°F
+        </div>
+        <div class="celcius">
+            Celcius: <span id="ch"></span>°C
+        </div>
+        <div class="reamur">
+            Reamur: <span id="reamur"></span>°R
+        </div>
+        <div class="kelvin">
+            Kelvin: <span id="kv"></span>°K
+        </div>
     </div>
     
     <script src="script.js"></script>
